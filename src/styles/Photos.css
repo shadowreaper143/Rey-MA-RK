@@ -1,0 +1,17 @@
+.photos {
+  background: #242526;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.photo-grid {
+  display: flex;
+  gap: 10px;
+}
+
+.photo-grid img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}

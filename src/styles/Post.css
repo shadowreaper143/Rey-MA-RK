@@ -1,0 +1,83 @@
+
+.post {
+  background-color: #1f1d1d;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #e1e5ea;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.post-profile-pic {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.post-user-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.post-user {
+  font-weight: 600;
+  font-size: 15px;
+  color: #f6f0f0;
+}
+
+.post-time {
+  font-size: 13px;
+  color: #65676b;
+}
+
+.post-content {
+  font-size: 15px;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+.post-image {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 12px;
+  border-top: 1px solid #ccd0d5;
+  padding-top: 8px;
+}
+
+.post-actions button {
+  flex: 1;
+  background: none;
+  border: none;
+  color: #65676b;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 0;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-radius: 6px;
+}
+
+.post-actions button:hover {
+  background-color: #f0f2f5;
+}

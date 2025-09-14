@@ -1,0 +1,16 @@
+.friends {
+  background: #242526;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.friend-grid {
+  display: flex;
+  gap: 10px;
+}
+
+.friend img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+}

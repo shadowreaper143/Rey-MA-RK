@@ -1,0 +1,15 @@
+.tabs {
+  display: flex;
+  justify-content: left;
+  background: #242526;
+  padding: 10px;
+  margin-top: 50px;
+}
+
+.tabs button {
+  background: none;
+  border: none;
+  color: #e4e6eb;
+  padding: 10px 20px;
+  cursor: pointer;
+}
